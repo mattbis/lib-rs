@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+[package]
+name = "lib-rs"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Zero-dependency Free Software Rust library (lib-agent conventions)"
+
+[lib]
+name = "lib_rs"
+path = "src-rs.main/lib.rs"
+
+[[test]]
+name = "json_test"
+path = "src-rs.testing/json_test.rs"
+
+[dependencies]
